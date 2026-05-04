@@ -14,7 +14,7 @@ export interface CourseType {
   rating: number;
   reviews: number;
   price: string;
-  level: "Beginner" | "Intermediate" | "Advanced";
+  level: "Beginner" | "Intermediate" | "Advanced" | "All Levels" | "Beginner to Pro";
   duration: string;
   image: string;
 }
@@ -30,7 +30,7 @@ export function CourseCard({ course, index }: { course: CourseType; index: numbe
       className="group relative rounded-2xl border border-border bg-card overflow-hidden shadow-sm hover:shadow-[0_0_30px_rgba(108,92,231,0.15)] transition-all duration-300"
     >
       <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/60 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-      
+
       <div className="relative h-48 w-full overflow-hidden bg-muted">
         <Image
           src={course.image}
@@ -39,8 +39,8 @@ export function CourseCard({ course, index }: { course: CourseType; index: numbe
           className="object-cover transition-transform duration-500 group-hover:scale-110"
         />
         <div className="absolute top-4 left-4 z-20">
-          <Badge 
-            variant="secondary" 
+          <Badge
+            variant="secondary"
             className="bg-black/50 backdrop-blur-md border-white/10 text-white hover:bg-black/70"
           >
             {course.level}

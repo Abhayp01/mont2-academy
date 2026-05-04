@@ -7,9 +7,9 @@ import { useGSAP } from "@gsap/react";
 const icons = [
   "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
   "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg",
-  "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg",
+  "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
   "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg",
-  "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+  "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg",
 ];
 
 export function OrbitingIcons() {
@@ -93,7 +93,7 @@ export function OrbitingIcons() {
         {/* Icons for Ring 2 */}
         <div className="ring-2-item absolute top-1/2 left-1/2 w-12 h-12 -ml-6 -mt-6 bg-black/50 backdrop-blur-md rounded-full border border-white/20 p-2 flex items-center justify-center shadow-[0_0_15px_rgba(249,115,22,0.3)]">
           <div className="w-full h-full rotate-[-30deg]">
-             <img src={icons[2]} alt="PyTorch" className="w-full h-full object-contain" />
+             <img src={icons[2]} alt="MySQL" className="w-full h-full object-contain" />
           </div>
         </div>
         
@@ -105,7 +105,7 @@ export function OrbitingIcons() {
 
         <div className="ring-2-item absolute top-1/2 left-1/2 w-12 h-12 -ml-6 -mt-6 bg-black/50 backdrop-blur-md rounded-full border border-white/20 p-2 flex items-center justify-center shadow-[0_0_15px_rgba(249,115,22,0.3)]">
           <div className="w-full h-full rotate-[-30deg]">
-            <img src={icons[4]} alt="React" className="w-full h-full object-contain" />
+            <img src={icons[4]} alt="NumPy" className="w-full h-full object-contain" />
           </div>
         </div>
       </div>

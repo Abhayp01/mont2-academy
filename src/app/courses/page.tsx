@@ -11,70 +11,103 @@ import { motion } from "framer-motion";
 
 const ALL_COURSES: CourseType[] = [
   {
-    id: "ds-python",
-    title: "Python for Data Science Masterclass",
-    instructor: "Dr. Sarah Chen",
+    id: "360-data-science",
+    title: "360 Data Science",
+    instructor: "Professional Data Scientists",
     rating: 4.9,
     reviews: 1240,
-    price: "$99",
-    level: "Beginner",
-    duration: "40 hours",
-    image: "https://images.unsplash.com/photo-1526379095098-d400fd0bfce8?q=80&w=800&auto=format&fit=crop"
+    price: "₹44,999",
+    level: "Beginner to Pro",
+    duration: "6 months",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop"
   },
   {
-    id: "ml-applied",
-    title: "Applied Machine Learning with Scikit-Learn",
-    instructor: "James Wilson",
+    id: "python-ml-bi",
+    title: "Python ML & Business Intelligence",
+    instructor: "Professional Data Scientists",
     rating: 4.8,
     reviews: 850,
-    price: "$149",
+    price: "₹34,999",
     level: "Intermediate",
-    duration: "65 hours",
+    duration: "4-5 months",
     image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=800&auto=format&fit=crop"
   },
   {
-    id: "dl-specialization",
-    title: "Deep Learning & Neural Networks",
-    instructor: "Dr. Elena Rodriguez",
+    id: "python-ml",
+    title: "Python & Machine Learning",
+    instructor: "Professional Data Scientists",
+    rating: 4.8,
+    reviews: 620,
+    price: "₹19,999",
+    level: "Intermediate",
+    duration: "3-4 months",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    id: "business-analyst",
+    title: "Business Analyst with Visualization",
+    instructor: "Professional Data Scientists",
     rating: 4.9,
     reviews: 2100,
-    price: "$199",
-    level: "Advanced",
-    duration: "80 hours",
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop"
+    price: "₹21,999",
+    level: "All Levels",
+    duration: "2-4 months",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop"
   },
   {
-    id: "mlops-deployment",
-    title: "MLOps: Deploying Models to Production",
-    instructor: "David Kim",
+    id: "sas-data-analyst",
+    title: "SAS for Data Analyst",
+    instructor: "Professional Data Scientists",
     rating: 4.7,
-    reviews: 520,
-    price: "$149",
-    level: "Advanced",
-    duration: "30 hours",
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop"
-  },
-  {
-    id: "stats-probability",
-    title: "Statistics & Probability for ML",
-    instructor: "Prof. Alan Turing (AI Avatar)",
-    rating: 4.9,
-    reviews: 3100,
-    price: "$79",
-    level: "Beginner",
-    duration: "45 hours",
+    reviews: 450,
+    price: "₹14,999",
+    level: "Intermediate",
+    duration: "2-3 months",
     image: "https://images.unsplash.com/photo-1509228468518-180dd4864904?q=80&w=800&auto=format&fit=crop"
   },
   {
-    id: "nlp-transformers",
-    title: "NLP with Transformers & LLMs",
-    instructor: "Dr. Elena Rodriguez",
+    id: "tableau-viz",
+    title: "Visualization Using Tableau",
+    instructor: "Professional Data Scientists",
+    rating: 4.8,
+    reviews: 1320,
+    price: "₹9,999",
+    level: "Beginner",
+    duration: "1-2 months",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: "power-bi",
+    title: "Visualization Using Power BI",
+    instructor: "Professional Data Scientists",
+    rating: 4.8,
+    reviews: 1150,
+    price: "₹9,999",
+    level: "Beginner",
+    duration: "1-2 months",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: "sql-server",
+    title: "SQL Server",
+    instructor: "Professional Data Scientists",
     rating: 4.9,
-    reviews: 980,
-    price: "$199",
-    level: "Advanced",
-    duration: "50 hours",
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop"
+    reviews: 890,
+    price: "₹9,999",
+    level: "Beginner",
+    duration: "4-6 weeks",
+    image: "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?q=80&w=800&auto=format&fit=crop"
+  },
+  {
+    id: "adv-excel",
+    title: "Advance Excel",
+    instructor: "Professional Data Scientists",
+    rating: 4.7,
+    reviews: 2100,
+    price: "₹4,999",
+    level: "All Levels",
+    duration: "4-5 weeks",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop"
   }
 ];
 
@@ -147,7 +180,7 @@ export default function CoursesPage() {
               <Button variant="outline" className="h-12 px-4 rounded-xl border-border bg-background gap-2 flex-shrink-0">
                 <Filter size={18} /> Filters
               </Button>
-              {["All", "Beginner", "Intermediate", "Advanced"].map((filter) => (
+              {["All", "Beginner", "Intermediate", "All Levels", "Beginner to Pro"].map((filter) => (
                 <Button 
                   key={filter}
                   variant={activeFilter === filter ? "default" : "outline"}

@@ -5,7 +5,8 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
-import { Moon, Sun, Menu, X, BrainCircuit } from "lucide-react";
+import { Moon, Sun, Menu, X } from "lucide-react";
+import Image from "next/image";
 
 const NAV_LINKS = [
   { name: "Home", path: "/" },
@@ -30,20 +31,29 @@ export function Navbar() {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b ${
-        scrolled
-          ? "bg-background/80 backdrop-blur-md border-white/10"
-          : "bg-transparent border-transparent"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b ${scrolled
+        ? "bg-background/80 backdrop-blur-md border-white/10"
+        : "bg-transparent border-transparent"
+        }`}
     >
       <div className="container mx-auto px-6 lg:px-12 h-20 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-10 h-10 rounded-xl bg-gradient-primary flex items-center justify-center text-white shadow-[0_0_15px_rgba(108,92,231,0.5)] group-hover:shadow-[0_0_25px_rgba(108,92,231,0.8)] transition-all duration-300">
-            <BrainCircuit size={24} />
-          </div>
-          <span className="font-bold font-heading text-xl tracking-tight">
-            MONT2 <span className="text-gradient">ACADEMY</span>
-          </span>
+          <Image
+            src="/logo_dark.png"
+            alt="Mont2 Academy Logo"
+            width={100}
+            height={100}
+            className="object-contain dark:hidden transition-all duration-300"
+            priority
+          />
+          <Image
+            src="/logo.png"
+            alt="Mont2 Academy Logo"
+            width={100}
+            height={100}
+            className="object-contain hidden dark:block transition-all duration-300"
+            priority
+          />
         </Link>
 
         {/* Desktop Nav */}
@@ -69,7 +79,7 @@ export function Navbar() {
               <Sun className="h-5 w-5 hidden dark:block" />
               <Moon className="h-5 w-5 block dark:hidden" />
             </button>
-            <Link href="/dashboard">
+            <Link href="#">
               <Button variant="ghost" className="hover:bg-white/5">
                 Log in
               </Button>
@@ -121,7 +131,7 @@ export function Navbar() {
                 </Link>
               ))}
               <hr className="border-border my-2" />
-              <Link href="/dashboard" onClick={() => setMobileMenuOpen(false)}>
+              <Link href="#" onClick={() => setMobileMenuOpen(false)}>
                 <Button variant="outline" className="w-full justify-center">
                   Log in
                 </Button>

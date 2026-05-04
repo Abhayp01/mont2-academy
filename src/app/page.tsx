@@ -17,37 +17,37 @@ import Image from "next/image";
 // MOCK DATA
 const MOCK_COURSES: CourseType[] = [
   {
-    id: "ds-python",
-    title: "Python for Data Science Masterclass",
-    instructor: "Dr. Sarah Chen",
+    id: "data-science",
+    title: "360 Data Science",
+    instructor: "Professional Data Scientists",
     rating: 4.9,
     reviews: 1240,
-    price: "$99",
-    level: "Beginner",
-    duration: "40 hours",
-    image: "https://picsum.photos/seed/course1/800/600"
+    price: "₹44,999",
+    level: "Beginner to Pro",
+    duration: "6 months",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
   },
   {
-    id: "ml-applied",
-    title: "Applied Machine Learning with Scikit-Learn",
-    instructor: "James Wilson",
+    id: "python-ml",
+    title: "Python ML & Business Intelligence",
+    instructor: "Professional Data Scientists",
     rating: 4.8,
     reviews: 850,
-    price: "$149",
+    price: "₹34,999",
     level: "Intermediate",
-    duration: "65 hours",
-    image: "https://picsum.photos/seed/course2/800/600"
+    duration: "4-5 months",
+    image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=800"
   },
   {
-    id: "dl-specialization",
-    title: "Deep Learning & Neural Networks",
-    instructor: "Dr. Elena Rodriguez",
+    id: "bi-visualization",
+    title: "Business Analyst with Visualization",
+    instructor: "Professional Data Scientists",
     rating: 4.9,
     reviews: 2100,
-    price: "$199",
-    level: "Advanced",
-    duration: "80 hours",
-    image: "https://picsum.photos/seed/course3/800/600"
+    price: "₹21,999",
+    level: "All Levels",
+    duration: "2-4 months",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
   }
 ];
 
@@ -116,29 +116,29 @@ const MOCK_TESTIMONIALS: Testimonial[] = [
 
 const MOCK_PRICING: PricingPlan[] = [
   {
-    id: "basic",
-    name: "Hobby",
-    price: "$0",
-    period: "/forever",
-    description: "Perfect for exploring data science.",
-    features: ["Access to Python fundamentals", "Basic statistics modules", "Community forum access", "1 personal project"]
+    id: "python-ml",
+    name: "Python & Machine Learning",
+    price: "₹19,999",
+    period: " once",
+    description: "Perfect for foundational learning.",
+    features: ["Python Programming", "Analytics using Python", "Machine Learning", "Duration: 3-4 months"]
   },
   {
-    id: "pro",
-    name: "Pro Career",
-    price: "$49",
-    period: "/month",
+    id: "python-ml-bi",
+    name: "Python ML & Business Intelligence",
+    price: "₹34,999",
+    period: " once",
     description: "Everything you need to get hired.",
     popular: true,
-    features: ["Full course catalog access", "Interactive coding environments", "Real-world ML projects portfolio", "Resume & interview prep", "Priority support"]
+    features: ["Python Programming", "Machine Learning", "Tableau / Power BI", "SQL", "Duration: 4-5 months"]
   },
   {
-    id: "lifetime",
-    name: "Lifetime",
-    price: "$499",
+    id: "data-science-360",
+    name: "360 Data Science",
+    price: "₹44,999",
     period: " once",
-    description: "Serious commitment to AI.",
-    features: ["Everything in Pro Career", "Lifetime access to all future updates", "1-on-1 mentorship sessions (monthly)", "Code reviews by industry experts", "Private Discord channel"]
+    description: "The complete package for experts.",
+    features: ["Everything in Python ML & BI", "SAS Base + Advance SAS", "Advance Excel", "MS SQL", "Duration: 6 months"]
   }
 ];
 
@@ -261,18 +261,18 @@ export default function Home() {
             <div className="hero-content flex flex-col items-center gap-8 max-w-4xl mx-auto">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-foreground/10 bg-foreground/5 backdrop-blur-md text-foreground">
                 <Sparkles size={16} className="text-mont-orange" />
-                <span className="text-sm font-medium tracking-wide">The #1 Platform for Data Science</span>
+                <span className="text-sm font-medium tracking-wide">Switch to a Better Career</span>
               </div>
 
               <h1 className="text-6xl md:text-8xl tracking-tight leading-tight text-foreground drop-shadow-2xl font-heading font-bold">
-                Master Data Science. <br />
+                Become a <br />
                 <span className="text-gradient font-semibold">
-                  Build Real AI.
+                  Data Scientist.
                 </span>
               </h1>
 
-              <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl leading-relaxed">
-                Learn Python, Machine Learning, Deep Learning, and crack top tech roles with our industry-vetted curriculum.
+              <p className="text-lg md:text-xl text-muted-foreground max-w-3xl leading-relaxed font-medium">
+                Empowering minds for tomorrow's challenges. Our curriculum blends theory and practice, equipping students with the tools to navigate the data-rich landscape. Join us in shaping the next generation of data-driven innovators.
               </p>
 
               <div className="flex flex-wrap items-center justify-center gap-4 mt-4">
@@ -298,7 +298,7 @@ export default function Home() {
               { icon: <Users className="text-mont-violet" />, value: "10,000+", rawValue: 10000, suffix: "+", decimals: 0, label: "Students Worldwide" },
               { icon: <Star className="text-yellow-400" />, value: "4.8/5", rawValue: 4.8, suffix: "/5", decimals: 1, label: "Average Rating" },
               { icon: <Trophy className="text-mont-orange" />, value: "500+", rawValue: 500, suffix: "+", decimals: 0, label: "Top Tech Placements" },
-              { icon: <Code className="text-mont-violet" />, value: "200+", rawValue: 200, suffix: "+", decimals: 0, label: "Real-world Projects" },
+              { icon: <LineChart className="text-mont-violet" />, value: "27.8", rawValue: 27.8, suffix: " LPA", decimals: 1, label: "Highest Salary" },
             ].map((stat, i) => (
               <div key={i} className="flex flex-col items-center text-center px-4 stat-card">
                 <div className="mb-3 p-3 bg-white/5 rounded-xl">{stat.icon}</div>

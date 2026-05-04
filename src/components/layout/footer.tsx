@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { BrainCircuit, Code2, MessageSquare, Briefcase } from "lucide-react";
+import { Code2, MessageSquare, Briefcase, Mail, Phone, MapPin } from "lucide-react";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -8,26 +9,37 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="col-span-1 md:col-span-1">
             <Link href="/" className="flex items-center gap-2 group mb-4">
-              <div className="w-8 h-8 rounded-lg bg-gradient-primary flex items-center justify-center text-white">
-                <BrainCircuit size={18} />
-              </div>
-              <span className="font-bold text-lg tracking-tight">
-                MONT2 <span className="text-gradient">ACADEMY</span>
-              </span>
+              <Image 
+                src="/logo_dark.png" 
+                alt="Mont2 Academy Logo" 
+                width={100} 
+                height={100} 
+                className="object-contain dark:hidden transition-all duration-300" 
+              />
+              <Image 
+                src="/logo.png" 
+                alt="Mont2 Academy Logo" 
+                width={100} 
+                height={100} 
+                className="object-contain hidden dark:block transition-all duration-300" 
+              />
             </Link>
             <p className="text-muted-foreground text-sm mb-6">
-              Empowering the next generation of data scientists and AI engineers with real-world skills.
+              Empowering minds for tomorrow's challenges. Our curriculum blends theory and practice, equipping students with the tools to navigate the data-rich landscape.
             </p>
-            <div className="flex items-center gap-4 text-muted-foreground">
-              <Link href="#" className="hover:text-foreground transition-colors">
-                <MessageSquare size={20} />
-              </Link>
-              <Link href="#" className="hover:text-foreground transition-colors">
-                <Code2 size={20} />
-              </Link>
-              <Link href="#" className="hover:text-foreground transition-colors">
-                <Briefcase size={20} />
-              </Link>
+            <div className="space-y-4 text-sm text-muted-foreground mb-6">
+              <div className="flex items-start gap-3">
+                <MapPin size={18} className="mt-0.5 flex-shrink-0 text-mont-orange" />
+                <span>FIRST FLOOR, LIC BUILDING, NEAR MEHRAULI BUS STAND, OPP. TO SARVODAYA KANYA</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <Phone size={18} className="flex-shrink-0 text-mont-orange" />
+                <span>+91 9821721889</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <Mail size={18} className="flex-shrink-0 text-mont-orange" />
+                <span>contact2mont2@gmail.com</span>
+              </div>
             </div>
           </div>
 

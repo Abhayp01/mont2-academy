@@ -1,0 +1,826 @@
+M O N T 2
+A C A D E M Y
+DATA SCIENTIST
+EMPOWERING MINDS FOR TOMORROW'S CHALLENGES. OUR CURRICULUM BLENDS THEORY AND PRACTICE,
+EQUIPPING STUDENTS WITH THE TOOLS TO NAVIGATE THE DATA-RICH LANDSCAPE. FROM FOUNDATIONAL
+PRINCIPLES TO CUTTING-EDGE TECHNIQUES, WE CULTIVATE ANALYTICAL THINKING AND PROBLEM-
+SOLVING SKILLS ESSENTIAL FOR SUCCESS IN DIVERSE INDUSTRIES. JOIN US IN SHAPING THE NEXT
+GENERATION OF DATA-DRIVEN INNOVATORSBECOME A 
+DATA SCIENTIST
+SWITCH TO A  BETTER CAREER
+Avg. annual 
+salary of a 
+data scientist :
+4.4 - 27.8 LPA
+OUR COURSES
+ CALL US TODAY 
+Email : 
+MACHINE LEARNING 
+PYTHON
+SQL
+TABLEAU
+MICROSOFT POWER BI 
+SAS
+EXCEL
+ALTERYX
+Trained By Professional
+Data Scientists
+For Working
+Professionals & Students
+contact2mont2@gmail.com
++91 9821721889
+FIRST FLOOR, LIC BUILDING,
+NEAR MEHRAULI BUS STAND,
+OPP. TO  SARVODAYA KANYA For Instant Enquiry call us @+91 9821721889
+GET TRAINED BY DATA SCIENTISTS ON 
+D A T A  A N A L Y T I C S  T O O L S CURRENT FEE STRUCTURE FOR MAJORLY ENROLLED COURSES
+COURSES One Time Payment 
+(excl. GST)
+EMI (3 Month)
+(excl. GST)
+360   Data Science
+Rs. 44,999 (59,999) Rs. 16,000 (21,000)
+Python Programming
+Analytics using Python & Machine Learning
+Tableau / Power BI
+SAS Base + Advance SAS
+MS SQL
+Advance Excel
+Duration:  6 months
+Python ML & Business Intelligence
+Rs. 34,999 (40,000) Rs. 12,500 (14,333)
+Python Programming
+Analytics using Python
+Machine learning
+Tableau / Power BI
+SQL
+Duration:  4 – 5 months
+Python & Machine Learning
+Rs. 19,999 Rs. 7,500Python Programming
+Analytics using Python & Machine Learning
+Duration:  3 – 4 months
+Business Analyst with Visualization
+Rs. 21,999 (25,000) Rs. 8,500 (9,500)
+Tableau/Power BI
+SQL
+Adv. Excel
+Duration:  2  - 4 months
+SAS for Data Analyst
+Rs. 14,999 Rs. 6,000SAS Base + Advance + SQL
+Duration:  2 – 3 months
+Visualization Using Tableau
+Rs. 9,999 Rs. 4,500Tableau, Tableau server/online
+Duration:  1-2 months
+Visualization Using Power BI
+Rs. 9,999 Rs. 4,500Power BI / Power Query Editor / Power BI Report
+Duration: 1-2 months
+SQL server
+Rs. 9,999 Rs. 4,500MS SQL Server Management Studio for Data Analyst
+Duration: 4 to 6 weeks
+Advance Excel Rs. 4,999 NA
+Duration: 4 to 5 weeks
+For Instant Enquiry call us @+91 9821721889
+oTRAINING PLAN
+PYTHON PROGRAMMING
+For Instant Enquiry call us @+91 9821721889
+Introduction and Overview to Python
+Environment Setup (Installation and setting up Python
+IDE-Anaconda-Spyder)
+Introduction
+History
+Features
+Setting up path
+Working with Python
+Basic Syntax
+Variable and Data Types 
+Operator
+Lists
+Introduction
+Accessing list 
+Operations
+Working with lists 
+Function and Methods
+Looping 
+For
+While
+Nested loops
+Tuple
+Introduction
+Accessing tuples 
+Operations
+Working
+Functions and Methods
+String Manipulation
+Accessing Strings
+Basic Operations
+String slices
+Function and Methods
+Modules
+Importing module
+Math module
+Random module
+Packages
+Composition
+Dictionaries
+Introduction
+Accessing values in
+dictionaries
+Working with dictionaries
+Properties
+Functions
+Functions
+Defining a function 
+Calling a function
+Types of functions 
+Function Arguments 
+Anonymous functions
+Global and local variablesFor Instant Enquiry call us @+91 9821721889
+Exception Handling
+Exception
+Exception Handling
+Except clause
+Try ? finally clause
+User Defined Exceptions
+Input-Output
+Printing on screen Reading data
+from keyboard
+Opening and closing file
+Reading and writing files
+Functions
+ADVANCE PYTHON PROGRAMMING
+OOPS concept
+Object Oriented Programming (Classes, Objects,
+Inheritance, Data Hiding) 
+Special method__init__()
+Class and object
+Attributes
+Inheritance
+Overloading
+Overriding
+Data hiding
+Database
+Handling error
+Regular expressions
+Match function 
+Search function
+Matching VS Searching
+Modifiers 
+Patterns
+Pandas 
+NumPy 
+Matplotlib
+Assignments and Case studies for better real time application understanding.
+MACHINE LEARNING USING PYTHON:
+For Instant Enquiry call us @+91 9821721889
+INTRODUCTION TO DATA SCIENCE WITH
+PYTHON
+What is analytics & Data Science?
+Common Terms in Analytics
+Analytics vs. Data warehousing, OLAP, MIS
+Reporting Relevance in industry and need of the
+hour
+Types of problems and business objectives in
+various industries
+How leading companies are harnessing the power
+of analytics?
+SCIENTIFIC
+DISTRIBUTIONS 
+USED IN PYTHON FOR
+DATA SCIENCE
+Numpy, scipy, pandas,
+scikitlearn, statmodels,
+nltk etc
+PYTHON: ESSENTIALS (CORE)
+Overview of Python- Starting with Python
+Introduction to installation of Python
+Introduction to Python Editors & IDE's(Spyder,
+pycharm, Jupyter, etc...) Understand Spyder &
+Customize Settings
+Concept of Packages/Libraries - Important
+packages (NumPy, SciPy, scikit-learn, Pandas,
+Matplotlib, etc)
+Installing & loading Packages & Name Spaces
+Data Types & Data objects/structures (strings,
+Tuples, Lists, Dictionaries)
+List and Dictionary Comprehensions
+Variable & Value Labels Date & Time Values
+Basic Operations - Mathematical - string - date
+Reading and writing data
+Simple plotting
+Control flow & conditional statements
+Debugging & Code profiling
+How to create class and modules and how to call
+them?
+DATA EXPLORATION
+FOR MODELING 
+Need for structured
+exploratory data
+EDA framework for
+exploring the data and
+identifying any problems
+with the data (Data Audit
+Report)
+Identify missing data
+Identify outliers data
+Visualize the data trends
+and patternsFor Instant Enquiry call us @+91 9821721889
+ACCESSING/IMPORTING AND EXPORTING DATA USING
+PYTHON MODULES
+Importing Data from various sources (Csv, txt, excel, access etc)
+Database Input (Connecting to database)
+Viewing Data objects - subsetting, methods
+Exporting Data to various formats
+Important python modules: Pandas, beautifulsoup
+DATA MANIPULATION - CLEANSING - MERGING USING PYTHON
+MODULES
+Cleansing Data with Python
+Data Manipulation steps (Sorting, filtering, duplicates, merging, appending,
+subsetting, derived variables, sampling, Data type conversions, renaming, formatting
+etc)
+Data manipulation tools (Operators, Functions, Packages, control structures, Loops,
+arrays etc) Python Built-in Functions (Text, numeric, date, utility functions)
+Python User Defined Functions
+Stripping out extraneous information
+Normalizing data
+Formatting data
+Important Python modules for data manipulation (Pandas, Numpy, re, math, string,
+datetime etc)
+INTRODUCTION TO STATISTICS
+Basic Statistics - Measures of Central
+Tendencies and Variance 
+Building blocks - Probability Distributions -
+Normal distribution- Central Limit Theorem
+Inferential Statistics -Sampling - Concept of
+Hypothesis Testing 
+Statistical Methods - Z/t-tests(One sample,
+independent, paired), Anova, Correlations and
+Chi-square
+Important modules for statistical methods:
+Numpy, Scipy, Pandas
+DATA PREPARATION
+Need of Data preparation 
+Consolidation/Aggregation -
+Outlier treatment - Flat
+Liners - Missing values-
+Dummy creation - Variable
+Reduction 
+Variable Reduction
+Techniques - Factor & PCA
+AnalysisFor Instant Enquiry call us @+91 9821721889
+SEGMENTATION: SOLVING SEGMENTATION PROBLEMS  
+Introduction to Segmentation
+Types of Segmentation (Subjective Vs Objective, Heuristic Vs. Statistical) 
+Heuristic Segmentation Techniques (Value Based, RFM Segmentation and Life Stage
+Segmentation)
+Behavioural Segmentation Techniques (K-Means Cluster Analysis) 
+Cluster evaluation and profiling - Identify cluster characteristics
+Interpretation of results - Implementation on new data
+UNSUPERVISED
+LEARNING:
+SEGMENTATION
+What is segmentation & Role
+of ML in Segmentation?
+Concept of Distance and
+related math background
+K-Means Clustering 
+Expectation Maximization 
+Hierarchical Clustering
+Spectral Clustering
+(DBSCAN) 
+Principle component
+Analysis (PCA)
+TIME SERIES
+FORECASTING: SOLVING
+FORECASTING
+PROBLEMS
+Introduction - Applications 
+Time Series Components(
+Trend, Seasonality, Cyclicity
+and Level) and
+Decomposition
+Classification of
+Techniques(Pattern based -
+Pattern less)
+Basic Techniques - Averages,
+Smoothening, etc
+Advanced Techniques - AR
+Models, ARIMA, etc
+Understanding Forecasting
+Accuracy- MAPE, MAD, MSE,
+etc
+LINEAR REGRESSION: SOLVING
+REGRESSION PROBLEMS
+Introduction - Applications
+Assumptions of Linear Regression
+Building Linear Regression Model
+Understanding standard metrics (Variable
+significance, R-square/Adjusted R- square, Global
+hypothesis,etc)
+Assess the overall effectiveness of the model
+Validation of Models (Re running Vs. Scoring)
+Standard Business Outputs (Decile Analysis, Error
+distribution (histogram), Model equation, drivers
+etc.)
+Interpretation of Results - Business Validation -
+Implementation on new data
+LOGISTIC REGRESSION: SOLVING
+CLASSIFICATION PROBLEMS 
+Introduction - Applications
+Linear Regression Vs. Logistic Regression Vs.
+Generalized Linear Models 
+Building Logistic Regression Model (Binary Logistic
+Model)
+Understanding standard model metrics
+(Concordance, Variable significance, Hosmer
+Lemeshov Test, Gini, KS, Misclassification, ROC
+Curve etc) 
+Validation of Logistic Regression Models (Re
+running Vs. Scoring)
+Standard Business Outputs (Decile Analysis, ROC
+Curve, Probability Cut-offs, Lift charts, Model
+equation, Drivers or variable importance, etc)
+Interpretation of Results - Business Validation -
+Implementation on new dataFor Instant Enquiry call us @+91 9821721889
+MACHINE LEARNING and ADVANCE Modelling Using PYTHON
+SUPERVISED LEARNING:
+KNN 
+What is KNN & Applications? 
+KNN for missing treatment 
+KNN For solving regression
+problems 
+KNN for solving
+classification problems 
+Validating KNN model
+Model fine tuning with hyper
+parameters
+MACHINE LEARNING -PREDICTIVE MODELING - BASICS
+Introduction to Machine Learning & Predictive Modelling
+Types of Business problems - Mapping of Techniques - Regression vs. classification vs.
+segmentation vs. Forecasting
+Major Classes of Learning Algorithms -Supervised vs Unsupervised Learning
+Different Phases of Predictive Modelling (Data Pre-processing, Sampling, Model
+Building, Validation) Overfitting (Bias-Variance Trade off) & Performance Metrics
+Feature engineering & dimension reduction
+Concept of optimization & cost function
+Overview of gradient descent algorithm
+Overview of Cross validation (Bootstrapping, K-Fold validation etc)
+Model performance metrics (R-square, Adjusted R-squre, RMSE, MAPE, AUC, ROC curve,
+recall,
+SUPERVISED LEARNING:
+NAÏVE BAYES 
+Concept of Conditional
+Probability 
+Bayes Theorem and Its
+Applications 
+Naïve Bayes for
+classification
+Applications of Naïve Bayes
+in Classifications
+SUPERVISED LEARNING: SUPPORT
+VECTOR MACHINES
+Motivation for Support Vector Machine &
+Applications
+Support Vector Regression
+Support vector classifier (Linear & Non-Linear)
+Mathematical Intuition (Kernel Methods Revisited,
+Quadratic Optimization and Soft Constraints)
+Interpretation of Outputs and Fine tune the
+models with hyper parameters 
+Validating SVM models
+SUPERVISED LEARNING: ARTIFICIAL
+NEURAL NETWORKS (ANN) 
+Motivation for Neural Networks and Its
+Applications
+Perceptron and Single Layer Neural Network, and
+Hand Calculations
+Learning In a Multi Layered Neural Net: Back
+Propagation and Conjugant Gradient Techniques
+Neural Networks for Regression
+Neural Networks for Classification
+Interpretation of Outputs and Fine tune the
+models with hyper parameters 
+Validating ANN modelsTABLEAU TRAINING:
+Welcome to tableau desktop
+What's new in tableau desktop
+Introduction - Why data
+visualization
+Architecture of Tableau
+Welcome! What is Tableau & Course
+Overview?
+Installation
+Data connectivity and navigation
+My first dashboard
+Adding labels and formatting
+Exporting the worksheet
+Connecting Tableau with different data
+sources
+Build-It-Yourself Exercises
+WORKING WITH DATA
+CONNECT TO AND PREPARE DATA
+DESIGN VIEWS AND ANALYZE DATA
+Multiple Table Join
+Data Blending
+Difference between joining and
+blending data, and
+when we should do each
+Toggle between to Direct
+Connection (Live) and
+Colors
+For Instant Enquiry call us @+91 9821721889
+CALCULATED FIELDS
+Working with aggregate versus
+disaggregate data
+Explain - #Number of Rows
+Basic Functions (String, Date,
+Numbers etc) 
+Usage of Logical conditions
+Open Tableau and Connect to Data
+Create a Scatter Plot with Show Me
+Create a Line Chart with Show Me Save
+your Work
+Step-by-Step: Explore Data with
+Tableau 
+Step 1 - Create a Basic View in Tableau 
+Step 2 - Create a Nested Table View 
+Step 3 - Create a Small Multiples View 
+Step 4 - Filter to Show a Subset of
+Data
+Step 5 - Color Marks by Region 
+Build a Bar Chart Build a Text Table
+Build a Line Chart
+Build a Scatter Plot
+Build a Heat Map
+Build a Histogram
+Build a Gantt Chart
+Build a Pie Chart
+Build a Treemap
+Build a Box Plot
+Build a Packed Bubble Chart
+Build a Map View
+Advance charts like Waterfall chart,
+Network
+Graph in TableauFor Instant Enquiry call us @+91 9821721889
+BUILDING INTERACTIVE
+DASHBOARDS-
+(BUILDING & CUSTOMIZING)
+Combining multiple visualizations
+into a dashboard (overview)
+Making your worksheet interactive
+by using
+actions
+Filter
+URL Highlight
+BUILDING VIEWS (REPORTS) -
+BASICS
+Date Aggregations and Date parts
+Cross tab & Tabular charts Totals &
+Subtotals
+Bar Charts & Stacked Bars
+Line Graphs with Date & Without Date
+Tree maps
+Scatter Plots
+Individual Axes, Blended Axes, Dual Axes
+&
+Combination chart
+Edit axis
+Parts of Views
+Sorting
+Trend lines Reference Lines Forecasting
+Filters
+Context filters
+Sets
+In/Out Sets
+Grouping
+Bins/Histograms
+Drilling up/down-drill through
+Hierarchies
+View data
+Actions (across sheets)
+BUILDING VIEWS (REPORTS) -
+ADVANCED MAPS
+Explain latitude and longitude
+Default location/Edit locations
+Symbol Map & Filled Map
+Custom Geo Coding
+Advanced data preparation +
+Analytics in Tableau
+Building box plots in Tableau
+Analysing box plot
+Working with large data sources
+Pivot and split
+Trend lines
+Data prep exercise
+Level of details (LOD) 
+LOD Type 1 (Include) 
+Understanding ATTR in Tableau 
+LOD Type 2 (Exclude) 
+LOD Type 3 (Fixed)
+Multiple fields in LOD Calculations
+Tableau Server
+Users and Groups
+Publishing Dashboards to the server
+Difference between Tableau online
+and Tableau server
+Combined Sets
+TABLEAU ASSIGNMENT AND CASE STUDIES
+Implementing the tableau concepts in real time data for better understanding of
+Industry requirementsSAS TRAINING:
+INTRODUCTION TO SAS PROGRAMMING
+Working in the SAS Environment
+Working with the Windows
+Enhance Editor
+Result Window 
+Log Window 
+Explorer Window
+Output Window
+Program Editor Window
+For Instant Enquiry call us @+91 9821721889
+DATA STEP PROCESSING
+Program Data Vector (PDV)
+Execution Phase and
+Compilation Phase
+Get Started with Output
+Delivery System (ODS)
+STATEMENT OPTIONS
+Global Statements
+Local Statements
+List Input 
+Modified Input 
+Column Input
+Named Input
+BASICS OF SAS LANGUAGE 
+SAS Libraries
+Data Sets
+Cube
+Data View
+Referencing Files in Catalog
+Creating a SAS Program 
+Components of SAS Program
+Characteristics of SAS Program
+Layout of SAS Program
+MANAGING DATA
+Exploring SAS data libraries using base SAS
+utility procedures
+Sorting observations in a SAS data set
+Conditionally execute SAS statements
+Use assignment statements in the DATA step 
+Modify variable attributes using options and
+statements in the DATA step
+Use SAS functions to manipulate character
+data, numeric data, and SAS date values
+Use SAS functions to convert character data
+to numeric and vice versa
+COMBINING SAS DATA SETS
+Concatenation 
+One-One Merging 
+Match Merging 
+One-One Reading 
+Updating or Setting
+ACCESSING DATA 
+Use FORMATTED, LIST and COLUMN
+input to read raw data files
+Use INFILE statement options to
+control processing when reading
+raw data files
+Use various components of an
+INPUT statement to process raw
+data files including column and line
+pointer controls, and trailing @
+controls
+Combine SAS data sets using the
+DATA stepCREATING SAS DATA SETS
+Create temporary and permanent
+SAS data sets 
+Create and manipulate SAS date
+values
+Control which observations and
+variables in a SAS data set are
+processed and output
+For Instant Enquiry call us @+91 9821721889
+CONDITIONAL STATEMENTS
+IF & IF THEN statement
+IF ELSE statement 
+Where condition 
+Like, Into Statements
+Loops (Do, While)
+DEBUGGING AND 
+HANDLING ERRORS
+Identify and resolve programming
+logic errors
+Checking for Errors, Warnings, Un-
+Initialization, missing values
+Recognize and correct syntax
+errors
+Examine and resolve data errors
+WRITING DATA TO 
+EXTERNAL FILES
+File Statement
+Put Statement
+PROCEDURES
+Proc Sort
+Proc Transpose
+Proc Print
+Proc Contents
+Proc Formats, Proc Compare
+Proc Append, Proc Tabulate
+Proc Report
+Proc Mean
+Proc Import, Proc Export 
+Proc Freq 
+Proc Means
+GENERATING REPORTS
+Generate list reports using the
+PRINT and REPORT procedures
+Enhance reports through the use
+of labels, SAS formats, user-
+defined formats
+Generate summary reports and
+frequency tables using base SAS
+procedures
+Case Study ImplementationADVANCE SAS TRAINING SYLLABUS 
+Introduction to SAS Macro Language
+Elements Introduction to Macro Variables
+Automatic Macro Variables
+User define Macro Variables
+How Macro processing will undergo inside
+the SAS
+system
+Macro Statements
+Macro Functions
+Autocall Macros
+For Instant Enquiry call us @+91 9821721889
+SAS MACROS
+SAS Libraries
+Introduction to SAS Macro
+Language Elements Introduction
+to Macro Variables
+Automatic Macro Variables
+User define Macro Variables
+How Macro processing will
+undergo inside the
+SAS system
+Macro Statements
+Macro Functions
+Autocall Macros
+MACRO PROCESSING
+Creating and using user-defined
+and automatic macro variables
+within the SAS Macro Language 
+Automating programs by defining
+and calling macros using the SAS
+Macro Language 
+Various system options available
+for macro debugging
+Displaying values of user-defined
+and automatic macro variables in
+SAS log
+Understand the use and
+implantation of macro functions
+ACCESSING DATA USING SQL
+Introduction to Proc SQL
+Generate detail reports by working with a
+single table or joining tables using PROC
+SQL
+Generate summary reports by working
+with a single table or joining tables using
+PROC SQL
+Inserting data into Tables
+Alter & update the tables
+Construct sub queries within a PROC SQL
+step
+SQL pass through Facility
+Connecting to DBMS
+Natural Joins
+SAS Advance Syllabus
+Case Study Implementation and AssignmentsSQL TRAINING
+For Instant Enquiry call us @+91 9821721889
+1. Introduction to SQL
+(What is SQL? Purpose of SQL, Who should learn SQL?, What are the subsets of
+SQL?,
+Data Definition Language, Data Manipulation Language, Data Control Language
+Data Definition Language (DDL), Data Manipulation Language (DML)
+2. Introduction
+(What is a Database?, Database Objects, Database Tables, Table Records
+SQL Server Management Studio, Create a new Database and Queries
+3. SQL Syntax
+(Focus on SQL Syntax, SQL keywords, SQL is not case sensitive, SQL Comments,
+SQL
+Commands, and writing SQL Statements.)
+CREATE TABLE, SQL Constraints, PRIMARY KEY /FOREIGN KEY, NOT NULL /
+Required Columns
+UNIQUE, ALTER TABLE, SELECT TOP Clause
+Joins, Different SQL JOINs
+4. SQL Data Types
+(SQL Numeric data types, Date and Time data types, Character and String data
+types,
+5. SQL Operators
+(SQL Arithmetic Operators, Comparison Operators, Logical Operators, and
+Bitwise
+Operators)
+6. SQL Expressions
+(SQL Boolean Expression, SQL Numeric Expression, and SQL Date Expression)
+7. SQL Comments
+Single-line comment, Multiple-line commentFor Instant Enquiry call us @+91 9821721889
+8. SQL – Data Definition Language Commands and Operations.
+(SQL Data Definition Language Commands, Create, Alter, Drop, Truncate,
+and Rename.
+Data Definition Language Operations, Create a Database, Use Database,
+Rename a
+Database, Drop Database, Create a Table, Rename Table, Add a Column to
+exiting Table,
+Add multiple columns to existing Table, Modify an existing column, Rename a
+Column,
+Drop a Column, Truncate a Table, and Drop a Table.)
+9. SQL – Data Manipulation Language Commands and
+Operations
+(Data Manipulation Language Commands, SELECT, INSERT, UPDATE, and
+DELETE.
+Data Manipulation Language Operations, Retrieving data from a table,
+inserting data into
+a table, updating existing data into a table, and deleting all records from a
+table.)
+10. SQL – Data Control Language Commands
+11. SQL Functions
+Built-in Functions, String Functions, Date and Time Functions, Mathematics
+and Statistics Functions
+12. SQL clauses
+The GROUP BY Statement, The HAVING Clause, User-defined Functions.
+13. SQL Queries and Sub Queries
+14. SQL Joins
+SQL ─  Using Joins, SQL - INNER JOIN, SQL ─  LEFT JOIN, SQL - RIGHT JOIN,
+SQL ─  FULL JOIN, SQL ─  SELF JOIN, SQL ─  CARTESIAN or CROSS JOIN, 
+SQL ─  UNIONS CLAUSE, The UNION ALL Clause, SQL ─  INTERSECT Clause
+SQL ─  EXCEPT Clause, SQL ─  Alias SyntaxFor Instant Enquiry call us @+91 9821721889
+POWER BI TRAINING:
+Module 1: Introduction to Power BI Part 1
+  Getting Started
+  Class Introduction (BI Basics)
+  Class Introduction (Power BI Desktop Overview)
+  Data Discovery with Power BI Desktop
+  Transforming Data (Basic Transforms)
+  Transforming Data (Add Column From Example)
+  Transforming Data (Appending Queries)
+  Transforming Data (Merging Queries)
+  Transforming Data (Combine Files)
+  Creating Calculated Columns and Tables (DAX Basics)
+  Creating Calculated Columns and Tables (Navigation Function)
+  Creating Calculated Columns and Tables (Calculated Tables)
+  Creating Calculated Measures (Measure Basics)
+Module 2:Introduction to Power BI Part 2
+  Introduction to Visualizing Data
+  Creating Basic Reports with the Power BI Desktop
+  Creating Interactive Reports (Adding Slicers for Filters)
+  Creating Interactive Reports (Visualizing Tabular Data)
+  Creating Interactive Reports (Visualizing Categorical Data)
+  Creating Interactive Reports (Visualizing Data Trends)
+  Creating Interactive Reports (Visualizing Geographical Data with Maps)
+  Creating Interactive Reports (Using Custom Visuals)
+  Using the Power BI Service (Using Power BI Q&A)
+  Using the Power BI Service (Excel Integration)
+  Refreshing the Data (Refreshing Data Overview)Module 3:Introduction to DAX
+  Getting Started
+  Data Modeling Basics (Overview)
+  Data Modeling Basics (Tabular)
+  What is DAX (Overview)
+  What is DAX (Tabular)
+  Creating Calculated Columns (Basics)
+  Creating Calculated Columns (Basics Continued)
+  Conditional and Logical Functions
+  Creating Calculated Measures
+  DAX as a Query Language
+Module 4:Advanced DAX
+  Working with Variables
+  Working with Filter Context (CALCULATE)
+  Working with Filter Context (FILTER and ALL)
+  Working with Filter Context (ALLEXCEPT)
+  Working with Filter Context (Totals)
+  CALCULATE and Time Intelligence (YTD and MTD)
+  Advanced DAX Function (CONTAINS)
+  Advanced DAX Function (FIND)
+  Advanced DAX Function (SEARCH and SUBSTITUTE)
+  Advanced DAX Function (ALLSELECTED)
+  Advanced DAX Function (RANKX)
+CAREER OPPORTUNITIES
+For Instant Enquiry call us @+91 9821721889
+GOOGLE
+MICROSOFT
+AMAZON
+FACEBOOK (META)
+APPLE
+IBM
+NETFLIX
+LINKEDIN
+UBER
+AIRBNB
+SALESFORCE
+ORACLE
+INTEL
+ADOBE
+TWITTER
+Graduates of our Data Scientist course have the potential to be 
+hired by leading companies in the industry, including:MONT2ACADEMY
+Ready to become a Data Scientist?
+At MONT2 Academy 
+or contact us at: 
++91 9821721889
+E n r o l l  N o w !   
